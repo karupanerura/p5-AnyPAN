@@ -1,6 +1,6 @@
 requires 'Class::Accessor::Lite';
 requires 'Exception::Tiny';
-requires 'Furl';
+requires 'Furl', '3.16';
 requires 'Furl::Response';
 requires 'Getopt::Long', '2.36';
 requires 'IO::Compress::Gzip';
